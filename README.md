@@ -1,16 +1,77 @@
-## Hi there 👋
+# Olá, eu sou Simelya! 👋
 
-<!--
-**Simelya01/Simelya01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de **Engenharia Eletrônica** e desenvolvedora em formação, com interesse em tecnologia, desenvolvimento de software e construção de soluções que unam conhecimento técnico e inovação.
 
-Here are some ideas to get you started:
+Tenho experiência e conhecimentos em desenvolvimento de aplicações utilizando **Python e Django**, além de tecnologias fundamentais para o desenvolvimento web, como **HTML, CSS e JavaScript**. Também possuo conhecimentos em **Linux**, explorando ferramentas e ambientes voltados para desenvolvimento e infraestrutura.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente, busco aprimorar continuamente minhas habilidades por meio de projetos práticos, estudos e novos desafios na área de tecnologia.
+
+---
+
+## 🚀 Tecnologias e ferramentas
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,django,js,html,css,linux,git,github" />
+
+</div>
+
+<br>
+
+### 💻 Tecnologias que conheço
+
+* 🐍 **Python**
+* 🌐 **Django**
+* 🟨 **JavaScript**
+* 🧱 **HTML**
+* 🎨 **CSS**
+* 🐧 **Linux**
+
+---
+
+## 🛠️ Áreas de interesse
+
+* Desenvolvimento Web
+* Desenvolvimento Backend
+* Engenharia de Software
+* Automação
+* Tecnologia e Inovação
+
+---
+
+## 📚 Atualmente estudando
+
+Atualmente, sigo aprofundando meus conhecimentos em desenvolvimento de software e tecnologia, buscando fortalecer tanto minha base em programação quanto minha capacidade de desenvolver soluções completas.
+
+Meu objetivo é continuar evoluindo através de projetos práticos e experiências que contribuam para minha formação profissional.
+
+---
+
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Simelya01&show_icons=true&theme=transparent&include_all_commits=true&count_private=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Simelya01&layout=compact&theme=transparent"/>
+
+</div>
+
+---
+
+## 🌐 Onde me encontrar
+
+<div align="center">
+
+<a href="https://github.com/Simelya01">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</div>
+
+---
+
+### 💡 "A tecnologia é uma ferramenta para transformar conhecimento em soluções."
+
+⭐ **Fique à vontade para explorar meus repositórios e acompanhar minha evolução como desenvolvedora!**
+

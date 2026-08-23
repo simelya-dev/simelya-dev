@@ -18,14 +18,6 @@ Atualmente, busco aprimorar continuamente minhas habilidades por meio de projeto
 
 <br>
 
-### 💻 Tecnologias que conheço
-
-* 🐍 **Python**
-* 🌐 **Django**
-* 🟨 **JavaScript**
-* 🧱 **HTML**
-* 🎨 **CSS**
-* 🐧 **Linux**
 
 ---
 
@@ -49,13 +41,17 @@ Meu objetivo é continuar evoluindo através de projetos práticos e experiênci
 
 ## 📊 Estatísticas do GitHub
 
-<div align="center">
+<br>
+<br>
+<div aligh="center">
+  
+ | ![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=RaiannyMartins&theme=midnight_purple) | ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=RaiannyMartins&theme=midnight_purple) | ![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=RaiannyMartins&theme=midnight_purple&utcOffset=8) |
+ | :-: | :-: | :-: |
 
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Simelya01&show_icons=true&theme=transparent&include_all_commits=true&count_private=true"/>
-
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Simelya01&layout=compact&theme=transparent"/>
-
-</div>
+ |![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RaiannyMartins&theme=midnight_purple) | [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=RaiannyMartins&theme=midnight-purple&hide_border=true)](https://git.io/streak-stats) |
+ | :-: | :-: 
+ 
+## 🏆 GitHub Trophies
 ---
 
 🌐 Onde me encontrar

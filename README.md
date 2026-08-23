@@ -53,9 +53,10 @@ Meu objetivo é continuar evoluindo através de projetos práticos e experiênci
 | :-: | :-: |
 
 </div>
+
 ---
 
-🌐 Onde me encontrar
+## 🌐 Onde me encontrar
 
 <div align="center">
 

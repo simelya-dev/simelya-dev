@@ -51,23 +51,22 @@ Meu objetivo é continuar evoluindo através de projetos práticos e experiênci
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Simelya01&show_icons=true&theme=transparent&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Simelya01&show_icons=true&theme=transparent&include_all_commits=true&count_private=true"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Simelya01&layout=compact&theme=transparent"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Simelya01&layout=compact&theme=transparent"/>
 
 </div>
-
 ---
 
-## 🌐 Onde me encontrar
+🌐 Onde me encontrar
 
 <div align="center">
 
-<a href="https://github.com/Simelya01">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-</a>
+<a href="https://github.com/Simelya01"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"> </a>
 
-</div>
+<a href="https://www.linkedin.com/in/simelya-souza-brito-62a8622a1"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"> </a>
+
+</div>>
 
 ---
 

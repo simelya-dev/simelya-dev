@@ -63,7 +63,7 @@ Meu objetivo é continuar evoluindo através de projetos práticos e experiênci
 
 <a href="https://www.linkedin.com/in/simelya-souza-brito-62a8622a1"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"> </a>
 
-</div>>
+</div>
 
 ---
 

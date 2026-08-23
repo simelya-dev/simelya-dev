@@ -43,15 +43,16 @@ Meu objetivo é continuar evoluindo através de projetos práticos e experiênci
 
 <br>
 <br>
-<div aligh="center">
-  
- | ![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=RaiannyMartins&theme=midnight_purple) | ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=RaiannyMartins&theme=midnight_purple) | ![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=RaiannyMartins&theme=midnight_purple&utcOffset=8) |
- | :-: | :-: | :-: |
 
- |![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RaiannyMartins&theme=midnight_purple) | [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=RaiannyMartins&theme=midnight-purple&hide_border=true)](https://git.io/streak-stats) |
- | :-: | :-: 
- 
-## 🏆 GitHub Trophies
+<div align="center">
+
+| ![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Simelya01&theme=github_dark) | ![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Simelya01&theme=github_dark) | ![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Simelya01&theme=github_dark&utcOffset=-3) |
+| :-: | :-: | :-: |
+
+| ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Simelya01&theme=github_dark) | [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Simelya01&theme=blueberry&hide_border=true)](https://git.io/streak-stats) |
+| :-: | :-: |
+
+</div>
 ---
 
 🌐 Onde me encontrar

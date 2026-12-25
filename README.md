@@ -39,17 +39,14 @@ Meu objetivo é continuar evoluindo através de projetos práticos e experiênci
 
 ---
 
-## 📊 Estatísticas do GitHub
-
-<br>
-<br>
+### Estatísticas do GitHub
 
 <div align="center">
 
-| ![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Simelya01&theme=github_dark) | ![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Simelya01&theme=github_dark) | ![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Simelya01&theme=github_dark&utcOffset=-3) |
+| ![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=simelya-dev&theme=radical) | ![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=simelya-dev&theme=radical) | ![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=simelya-dev&theme=radical&utcOffset=-3) |
 | :-: | :-: | :-: |
 
-| ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Simelya01&theme=github_dark) | [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Simelya01&theme=blueberry&hide_border=true)](https://git.io/streak-stats) |
+| ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=simelya-dev&theme=radical) | [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=simelya-dev&background=120202&border=3b0606&stroke=3b0606&ring=dc2626&fire=ef4444&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ef4444&sideLabels=d8b4b4&dates=cfa3a3)](https://git.io/streak-stats) |
 | :-: | :-: |
 
 </div>

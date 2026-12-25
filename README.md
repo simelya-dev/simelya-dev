@@ -1,41 +1,63 @@
-# Olá, eu sou Simelya! 👋
-
-Sou estudante de **Engenharia Eletrônica** e desenvolvedora em formação, com interesse em tecnologia, desenvolvimento de software e construção de soluções que unam conhecimento técnico e inovação.
-
-Tenho experiência e conhecimentos em desenvolvimento de aplicações utilizando **Python e Django**, além de tecnologias fundamentais para o desenvolvimento web, como **HTML, CSS e JavaScript**. Também possuo conhecimentos em **Linux**, explorando ferramentas e ambientes voltados para desenvolvimento e infraestrutura.
-
-Atualmente, busco aprimorar continuamente minhas habilidades por meio de projetos práticos, estudos e novos desafios na área de tecnologia.
-
----
-
-## 🚀 Tecnologias e ferramentas
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,django,js,html,css,linux,git,github" />
+# Olá, eu sou Simelya Souza Brito! `</>`
 
-</div>
+**Desenvolvedora Full Stack & Técnica em Desenvolvimento de Sistemas**  
+Estudante de **Engenharia Elétrica** na Unimontes • Estagiária de TI
 
 <br>
 
+<a href="https://simelya.dev">
+  <img src="https://img.shields.io/badge/Portf%C3%B3lio-240404?style=for-the-badge&logo=vercel&logoColor=ef4444" alt="Portfólio" />
+</a>
+<a href="https://www.linkedin.com/in/simelya-souza-brito-62a8622a1">
+  <img src="https://img.shields.io/badge/LinkedIn-3b0606?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="LinkedIn" />
+</a>
+<a href="mailto:simelyasouzabrito@gmail.com">
+  <img src="https://img.shields.io/badge/E--mail-dc2626?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="E-mail" />
+</a>
+<a href="https://review-cards-mu.vercel.app/">
+  <img src="https://img.shields.io/badge/Review%20Cards-120202?style=for-the-badge&logo=react&logoColor=ef4444" alt="Review Cards" />
+</a>
+
+</div>
 
 ---
 
-## 🛠️ Áreas de interesse
+### Sobre mim
 
-* Desenvolvimento Web
-* Desenvolvimento Backend
-* Engenharia de Software
-* Automação
-* Tecnologia e Inovação
+Atuo no desenvolvimento de aplicações web e infraestrutura em produção, unindo **back-end, front-end e nuvem** para tirar projetos do código e colocá-los no ar com segurança e boa experiência de uso.
+
+No dia a dia trabalho com manutenção e evolução de sistemas **Python / Django**, interfaces responsivas com **JavaScript, React e Tailwind CSS**, e ambientes Linux containerizados com **Docker, Nginx, Portainer e Oracle Cloud Infrastructure (OCI)**.
 
 ---
 
-## 📚 Atualmente estudando
+### Tecnologias e ferramentas
 
-Atualmente, sigo aprofundando meus conhecimentos em desenvolvimento de software e tecnologia, buscando fortalecer tanto minha base em programação quanto minha capacidade de desenvolver soluções completas.
+<div align="center">
 
-Meu objetivo é continuar evoluindo através de projetos práticos e experiências que contribuam para minha formação profissional.
+<img src="https://skillicons.dev/icons?i=python,django,js,react,vite,html,css,tailwind" alt="Desenvolvimento" />
+<br>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,docker,nginx,linux,aws,git,github" alt="Infraestrutura e Banco de Dados" />
+
+</div>
+
+---
+
+### Projetos em destaque
+
+- **[Review Cards](https://review-cards-mu.vercel.app/)** — Aplicação web de flashcards e agenda de estudos com foco em revisão rápida pré-prova, modo visitante em `localStorage`, login com Google OAuth e persistência via Supabase (`React`, `Vite`, `Supabase`, `Vercel`).
+- **Portal ASA Minas** — Desenvolvimento de componentes responsivos, páginas de notícias e cards de projetos (`Django Templates`, `Tailwind CSS`, `JavaScript`).
+- **WhatsApp Web Prefixer** — Extensão de navegador interna para padronização automática de mensagens (`JavaScript`, `DOM`, `Chrome Extension`).
+
+---
+
+### Áreas de interesse
+
+- Desenvolvimento Full Stack & Backend
+- DevOps, Cloud Computing & Infraestrutura Linux
+- Automação de fluxos e Segurança Web
+- UI/UX e Interfaces Responsivas
 
 ---
 
@@ -53,19 +75,9 @@ Meu objetivo é continuar evoluindo através de projetos práticos e experiênci
 
 ---
 
-## 🌐 Onde me encontrar
-
 <div align="center">
-
-<a href="https://github.com/Simelya01"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"> </a>
-
-<a href="https://www.linkedin.com/in/simelya-souza-brito-62a8622a1"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"> </a>
-
-</div>
-
----
 
 ### 💡 "A tecnologia é uma ferramenta para transformar conhecimento em soluções."
 
 ⭐ **Fique à vontade para explorar meus repositórios e acompanhar minha evolução como desenvolvedora!**
-
+</div>
